@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ product.name }}</title>
+</head>
+<body>
+
+<h1>{{ product.name }}</h1>
+
+<p>{{ product.description }}</p>
+
+<h3>Price: ₹{{ product.price }}</h3>
+
+<a href="/">Back to Home</a>
+
+
+
+<a href="/add-to-cart/{{ product.id }}/">
+    <button>Add To Cart</button>
+</a>
+
+<br><br>
+
+<a href="/cart/">View Cart</a>
+
+</body>
+</html>
